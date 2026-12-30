@@ -1,5 +1,7 @@
 # coupon-api: Discount codes with an end date and a limit
 
+**[Example](https://sornisith.github.io/example/coupon-api)**
+
 Coupons in percent or money, with first day, last day, smallest cart and maximum uses. A use counts in the same transaction as the order, so the last coupon is never used twice.
 
 ## Configuration
